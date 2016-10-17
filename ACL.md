@@ -11,7 +11,7 @@ Managing access levels  include:
 
 ## Simple ACL permissions/groups/roles
 
-![alt text]( "Api")
+![alt text](https://github.com/Versusmind/assets/raw/master/acl-api.png "Api")
 
 You can use those functions via the Acl [Facade](http://laravel.com/docs/5.1/facades)
 
@@ -21,7 +21,7 @@ Example
 
 ### Database
 
-![alt text](/ndrx/myo2/wikis/images/acl-database.png "Database")
+![alt text](https://github.com/Versusmind/assets/raw/master/acl-database.png "Database")
 
 ### Middleware
 
